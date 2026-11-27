@@ -1,5 +1,5 @@
 # To build and run this application using Docker:
-1. `docker build -t esaas-randomword` This will build a Docker image for this application based on Ruby 4.0.10, and assigns
+1. `docker build -t esaas-randomword .` This will build a Docker image for this application based on Ruby 4.0.10, and assigns
 the image name of `esaas-randomword`. Following this command, you should see the image in the Docker Desktop application. Note that
 it is not yet a running container.
 
